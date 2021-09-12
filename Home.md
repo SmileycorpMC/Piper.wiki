@@ -51,6 +51,10 @@ Rarity determines the colour of an item's name, `"COMMON"` gives the item white 
 
 Alternatively you can specify one of the text formatting colours e.g.: `"GREEN"`. [For a list of colour codes check here.](https://minecraft.fandom.com/wiki/Formatting_codes)
 
+# "enchanted" 
+
+By default this is false, by setting enchanted to true the item has the glint effect present on enchanted items.
+
 # "entities"
 
 This is a list of entities that will follow you when you use the item, it uses the registry name, like /summon uses.
