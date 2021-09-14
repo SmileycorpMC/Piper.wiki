@@ -45,6 +45,10 @@ Cooldown determines the time in ticks before the item can be used, similar to ho
 
 Durability determines how many times the instrument can be used before breaking, if the field is not used or 0, then the item does not get damaged or break.
 
+# "radius"
+
+Radius is a float that determines how many blocks away from the user entities can be before they start following.
+
 # "rarity" 
 
 Rarity determines the colour of an item's name, `"COMMON"` gives the item white text, `"UNCOMMON"` gives the item yellow text (like enchanted books), `"RARE"` gives the item aqua text (like music disks), and `"EPIC"` gives the item purple text (like enchanted golden apples).
